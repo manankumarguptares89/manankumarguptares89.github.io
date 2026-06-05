@@ -1,0 +1,102 @@
+{
+  "basics": {
+    "name": "Dr. Manan Kumar Gupta",
+    "label": "Researcher & Educator",
+    "image": "assets/profile.jpg",
+    "email": "contact@example.com",
+    "phone": "+1 234 567 890",
+    "summary": "A passionate researcher and educator with a focus on cutting-edge technologies and deep learning. I love exploring new domains and sharing knowledge with students."
+  },
+  "aboutMe": "I am deeply fascinated by the intersection of artificial intelligence and distributed systems.",
+  "academicCareer": [
+    {
+      "institution": "University of Technology",
+      "degree": "Ph.D. in Computer Science",
+      "year": "2023",
+      "details": "Dissertation on scalable neural networks."
+    },
+    {
+      "institution": "Institute of Engineering",
+      "degree": "M.Tech in Data Science",
+      "year": "2018",
+      "details": "Thesis on predictive modeling."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Academic Institute",
+      "position": "Assistant Professor",
+      "startDate": "2023-08-01",
+      "endDate": "Present",
+      "summary": "Teaching advanced topics in computer science and leading a research group."
+    }
+  ],
+  "subjectsTaught": [
+    "Advanced Data Structures",
+    "Machine Learning",
+    "Distributed Systems",
+    "Artificial Intelligence"
+  ],
+  "skills": [
+    "Research Methodology",
+    "Academic Writing",
+    "Data Analysis",
+    "System Architecture"
+  ],
+  "languagesKnown": [
+    "English (Fluent)",
+    "Hindi (Native)",
+    "German (Basic)"
+  ],
+  "technologiesKnown": [
+    "Python",
+    "JavaScript",
+    "C++",
+    "React",
+    "Node.js",
+    "PyTorch",
+    "TensorFlow"
+  ],
+  "publications": [
+    "Gupta, M. K., & Coauthor, A. (2022). A Novel Approach to Deep Learning in Edge Devices. Journal of Advanced Computation, 45(3), 112-128.",
+    "Gupta, M. K. (2020). Efficient Data Structures for Large Scale Graph Processing. International Conference on Data Engineering (ICDE), 400-415."
+  ],
+  "achievements": [
+    "Best Paper Award at ICDE 2020",
+    "University Gold Medalist (M.Tech)"
+  ],
+  "awards": [
+    "National Science Foundation Grant (2021)",
+    "Excellence in Teaching Award (2024)"
+  ],
+  "hobbies": [
+    "Photography",
+    "Reading Sci-Fi",
+    "Traveling"
+  ],
+  "researchInterests": [
+    "Deep Learning",
+    "Federated Learning",
+    "Graph Neural Networks",
+    "Edge AI"
+  ],
+  "projects": [
+    {
+      "title": "Project Alpha: Edge Federated Learning",
+      "description": "Led a team of 5 researchers to deploy FL on constrained devices."
+    },
+    {
+      "title": "Project Beta: Graph Scalability",
+      "description": "Developed a novel algorithm improving graph processing speed by 40%."
+    }
+  ],
+  "workshopsOrganized": [
+    "Workshop on Edge AI (2023) - Main Organizer",
+    "Introduction to PyTorch (2022) - Co-organizer"
+  ],
+  "conferencesAttended": [
+    "NeurIPS 2023 - Presenter",
+    "ICDE 2020 - Keynote Speaker",
+    "ACM SIGKDD 2019 - Attendee"
+  ]
+}

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Manan Kumar Gupta - Portfolio</title>
+    <meta name="description" content="Portfolio of Dr. Manan Kumar Gupta, showcasing research, teaching, and professional experience.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div id="particles-js"></div>
+
+    <header class="glass-nav">
+        <div class="nav-container">
+            <h1 class="logo">MG.</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><button class="tab-btn active" data-target="about"><i class="fa-solid fa-user"></i> About Me</button></li>
+                    <li><button class="tab-btn" data-target="research"><i class="fa-solid fa-microscope"></i> Research</button></li>
+                    <li><button class="tab-btn" data-target="teaching"><i class="fa-solid fa-chalkboard-user"></i> Teaching</button></li>
+                    <li><button class="tab-btn" data-target="hobbies"><i class="fa-solid fa-camera-retro"></i> Hobbies</button></li>
+                    <li><button class="tab-btn" data-target="resume"><i class="fa-solid fa-file-pdf"></i> CV</button></li>
+                    <li><button class="tab-btn" data-target="contact"><i class="fa-solid fa-address-card"></i> Contact</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- About Me Section -->
+        <section id="about" class="tab-content active">
+            <div class="about-grid">
+                <!-- Left Pane: Bio & DP -->
+                <div class="bio-pane glass-card">
+                    <div class="profile-img-container">
+                        <img src="assets/profile.jpg" alt="Dr. Manan Kumar Gupta" class="profile-pic" onerror="this.src='https://via.placeholder.com/200x200?text=Profile+Pic'">
+                    </div>
+                    <h2>Dr. Manan Kumar Gupta</h2>
+                    <p class="bio-text" id="bio-summary">Loading biography...</p>
+                </div>
+                
+                <!-- Right Pane: Photo Gallery -->
+                <div class="gallery-pane glass-card">
+                    <h3><i class="fa-solid fa-images"></i> Snapshot Gallery</h3>
+                    <div class="photo-grid">
+                        <div class="photo-item"><img src="assets/gallery/1.jpg" alt="Gallery 1" onerror="this.src='https://via.placeholder.com/150?text=Pic+1'"></div>
+                        <div class="photo-item"><img src="assets/gallery/2.jpg" alt="Gallery 2" onerror="this.src='https://via.placeholder.com/150?text=Pic+2'"></div>
+                        <div class="photo-item"><img src="assets/gallery/3.jpg" alt="Gallery 3" onerror="this.src='https://via.placeholder.com/150?text=Pic+3'"></div>
+                        <div class="photo-item"><img src="assets/gallery/4.jpg" alt="Gallery 4" onerror="this.src='https://via.placeholder.com/150?text=Pic+4'"></div>
+                    </div>
+                </div>
+            <!-- Bottom Area: Interactive CV Viewer -->
+            <div class="cv-viewer glass-card mt-2">
+                <h3><i class="fa-solid fa-file-lines"></i> Interactive CV</h3>
+                <div id="interactive-cv-content" class="cv-content-area">
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section (A4 Printable) -->
+        <section id="resume" class="tab-content">
+            <div class="cv-actions" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h2><i class="fa-solid fa-file-pdf"></i> Printable CV</h2>
+                <button class="action-btn print-btn" onclick="window.print()"><i class="fa-solid fa-download"></i> Download as PDF</button>
+            </div>
+            
+            <!-- A4 CV Page -->
+            <div class="cv-a4-page glass-card" id="a4-cv-content">
+                <div class="loader"></div>
+                <p class="text-center" style="color: black;">Loading CV...</p>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research" class="tab-content">
+            <div class="glass-card">
+                <h2>Research Interests & Projects</h2>
+                <div class="research-grid">
+                    <div class="interests">
+                        <h3><i class="fa-solid fa-lightbulb"></i> Core Interests</h3>
+                        <ul class="styled-list" id="research-interests-list">
+                            <li>Artificial Intelligence & Deep Learning</li>
+                            <li>Data Mining & Large Scale Graph Processing</li>
+                            <li>Edge Computing</li>
+                        </ul>
+                    </div>
+                    <div class="projects">
+                        <h3><i class="fa-solid fa-flask"></i> Current Projects</h3>
+                        <ul class="styled-list">
+                            <li>Project Alpha: Federated Learning on Edge Devices</li>
+                            <li>Project Beta: Scalable Graph Neural Networks</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-card mt-2">
+                <h3><i class="fa-solid fa-book-open"></i> Publications (ORCID)</h3>
+                <div class="orcid-input-area">
+                    <input type="text" id="orcid-id" placeholder="Enter ORCID iD (e.g. 0000-0002-1825-0097)" value="">
+                    <button id="fetch-orcid-btn" class="action-btn">Fetch Publications</button>
+                </div>
+                <div id="orcid-publications" class="publications-list">
+                    <p class="text-muted">Enter an ORCID iD above or check CV for local publications.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teaching Section -->
+        <section id="teaching" class="tab-content">
+            <div class="glass-card">
+                <h2><i class="fa-solid fa-chalkboard-user"></i> Subjects Taught</h2>
+                <div class="teaching-grid">
+                    <div class="course-card">
+                        <i class="fa-solid fa-code course-icon"></i>
+                        <h4>Advanced Data Structures</h4>
+                        <p>Undergraduate level. Focus on trees, graphs, and algorithmic complexity.</p>
+                    </div>
+                    <div class="course-card">
+                        <i class="fa-solid fa-network-wired course-icon"></i>
+                        <h4>Machine Learning</h4>
+                        <p>Graduate level. Supervised, unsupervised learning, and neural networks.</p>
+                    </div>
+                    <div class="course-card">
+                        <i class="fa-solid fa-server course-icon"></i>
+                        <h4>Distributed Systems</h4>
+                        <p>Graduate level. Consensus, replication, and cloud architectures.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies" class="tab-content">
+            <div class="glass-card">
+                <h2><i class="fa-solid fa-rss"></i> Dynamic Feeds & Hobbies</h2>
+                <p class="mb-2">A real-time look into my writings, reading list, and photography.</p>
+                <div class="dynamic-panes-grid">
+                    <!-- Substack Column -->
+                    <div class="feed-column">
+                        <h3><i class="fa-solid fa-pen-nib"></i> Substack Blogs</h3>
+                        <div class="feed-scroll-area" id="substack-feed">
+                            <div class="loader"></div>
+                            <p class="text-center text-muted">Loading latest posts...</p>
+                        </div>
+                    </div>
+                    
+                    <!-- IG Books Column -->
+                    <div class="feed-column">
+                        <h3><i class="fa-solid fa-book-open"></i> @broke.bibliophile_</h3>
+                        <div class="feed-scroll-area ig-placeholder">
+                            <!-- Placeholder for 3rd Party IG Widget (e.g., Elfsight) -->
+                            <p class="text-muted"><i class="fa-brands fa-instagram fa-2x"></i><br><br>Insert Instagram Embed Script Here</p>
+                        </div>
+                    </div>
+
+                    <!-- IG Art Column -->
+                    <div class="feed-column">
+                        <h3><i class="fa-solid fa-camera"></i> @moodyespresso</h3>
+                        <div class="feed-scroll-area ig-placeholder">
+                            <!-- Placeholder for 3rd Party IG Widget (e.g., Elfsight) -->
+                            <p class="text-muted"><i class="fa-brands fa-instagram fa-2x"></i><br><br>Insert Instagram Embed Script Here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="tab-content">
+            <div class="glass-card text-center">
+                <h2>Get In Touch</h2>
+                <p class="mb-2">Feel free to reach out for collaborations or just to say hi.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" title="Gmail"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="#" class="social-icon" title="Outlook"><i class="fa-solid fa-envelope-open-text"></i></a>
+                    <a href="#" class="social-icon" title="Signal"><i class="fa-solid fa-comment-sms"></i></a>
+                    <a href="#" class="social-icon" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <p>&copy; <span id="year"></span> Dr. Manan Kumar Gupta. Built with HTML, CSS, & JS.</p>
+    </footer>
+
+    <!-- Particles.js for scientific swarm background -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
