@@ -3,17 +3,17 @@
     "name": "Dr. Manan Kumar Gupta",
     "label": "Researcher & Educator",
     "image": "assets/profile.jpg",
-    "email": "contact@example.com",
+    "email": "manankumargupta89@gmail.com",
     "phone": "+1 234 567 890",
-    "summary": "A passionate researcher and educator with a focus on cutting-edge technologies and deep learning. I love exploring new domains and sharing knowledge with students."
+    "summary": "Currently stuck between finding time for reading science fiction novels and designing course materials for my students. Apart from that researching the current trends of the intersection of Artificisal Intelligence and Computaional Biology takes up most of my time. I like to write a lot, but academic writing cause my body temperature and migraine to trigger up higher. "
   },
-  "aboutMe": "I am deeply fascinated by the intersection of artificial intelligence and distributed systems.",
+  "aboutMe": "I am deeply fascinated by the intersection of artificial intelligence and computational biology, especially how everything in the domaain of machine learning is intricately related to Manifolds and RKHS.",
   "academicCareer": [
     {
       "institution": "University of Technology",
-      "degree": "Ph.D. in Computer Science",
-      "year": "2023",
-      "details": "Dissertation on scalable neural networks."
+      "degree": "Ph.D. in Bioinformatics",
+      "year": "2025",
+      "details": "Computational intelligence approaches on Next generation Sequencing data for Cancer associated gene prediction."
     },
     {
       "institution": "Institute of Engineering",
